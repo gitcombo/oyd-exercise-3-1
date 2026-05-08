@@ -48,4 +48,4 @@ $ curl http://54.201.149.207:8080/health
 $ curl -X POST http://54.201.149.207:8080/echo \
   -H 'Content-Type: application/json' -d '{"msg":"hello"}'
 {"msg":"hello","compute":"ec2"}
-```
+```# CI test
