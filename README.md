@@ -49,3 +49,7 @@ $ curl -X POST http://54.201.149.207:8080/echo \
   -H 'Content-Type: application/json' -d '{"msg":"hello"}'
 {"msg":"hello","compute":"ec2"}
 ```
+
+## CI Pipeline Evidence
+
+Pull Request : https://github.com/gitcombo/oyd-exercise-3-1/pull/1
